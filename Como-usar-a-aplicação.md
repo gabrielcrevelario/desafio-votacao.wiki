@@ -1,4 +1,4 @@
 # Primeiro passo
 De um git clone da aplicação, recomendo abrir o projeto no Intelij, logo depois vai para pasta docker, instale o docker caso não tenha instalado, use o comando docker-compose up -d para subir o banco de dados mongodb, depois inicie o projeto normalmente.
 ## Sobre o projeto:
-Foi desenvolvido com base em principios SOLID, injeção de dependências,  conta com testes unitários em Junit Mockito, além disso ele foi desenvolvido em Spring WebFlux com reactiveMongoDB, permite milhares de usuários acessando ao mesmo tempo por não ser bloqueante, boas praticas de desenvolvimento de software
+Foi desenvolvido com base em principios SOLID, injeção de dependências,  conta com testes unitários em Junit Mockito, além disso ele foi desenvolvido em Spring WebFlux com reactiveMongoDB, permite milhares de usuários acessando ao mesmo tempo por não ser bloqueante, boas praticas de desenvolvimento de software, use o arquivo postman para acessar as principais urls 
